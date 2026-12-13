@@ -39,7 +39,7 @@ use std::{
 // The name of the program binary
 const BIN_NAME: &str = "gram";
 
-// The stack size in bytes.
+// The stack size in bytes
 const STACK_SIZE: usize = 16 * 1024 * 1024; // 16 mebibytes (MiB)
 
 // This struct represents the command-line arguments.
