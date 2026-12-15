@@ -7,6 +7,7 @@ documentation = "https://github.com/gramlang/gram"
 readme = "README.md"
 repository = "https://github.com/gramlang/gram"
 license = "MIT"
+keywords = ["cli", "distributed-systems", "interpreter", "programming-language", "type-checker"]
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive", "wrap_help"] }
