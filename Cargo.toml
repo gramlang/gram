@@ -1,6 +1,6 @@
 [package]
 name = "gram"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A programming language for distributed systems."
 documentation = "https://github.com/gramlang/gram"

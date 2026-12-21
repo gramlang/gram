@@ -1,0 +1,41 @@
+.TH GRAM 1 2026-12-21 "Gram"
+.SH NAME
+gram \- check and run Gram programs
+.SH SYNOPSIS
+.B gram
+.I path
+.br
+.B gram check
+.I path
+.br
+.B gram run
+.I path
+.br
+.B gram shell\-completion
+.I shell
+.SH DESCRIPTION
+Gram is a programming language for distributed systems.
+Give
+.B gram
+a path to a program entry point to check and run it.
+.SH COMMANDS
+.TP
+.BI check " path"
+Type-check a program and print its elaborated term and type.
+.TP
+.BI run " path"
+Type-check and evaluate a program, then print the result.
+.TP
+.BI shell\-completion " shell"
+Print a completion script for Bash, Fish, Zsh, PowerShell, or Elvish.
+.SH OPTIONS
+.TP
+.BR \-h ", " \-\-help
+Print help.
+.TP
+.BR \-v ", " \-\-version
+Print the version.
+.SH EXAMPLES
+.B gram program.g
+.br
+.B gram check program.g
